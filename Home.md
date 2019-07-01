@@ -7,12 +7,15 @@ Welcome to the swap-blockchain-explorer wiki!
 ## **Compiling swap daemon on Ubuntu 18.04**
 
 ``sudo apt update``
+
 Installing dependencies
-sudo apt-get install build-essential cmake pkg-config libboost-all-dev libssl-dev libzmq3-dev libunbound-dev libsodium-dev libreadline6-dev libpgm-dev libnorm-dev
-cd ~
-git clone --recursive https://github.com/swap-dev/swap
-cd swap
-USE_SINGLE_BUILDDIR=1 make -j
+
+`sudo apt-get install build-essential cmake pkg-config libboost-all-dev libssl-dev libzmq3-dev libunbound-dev libsodium-dev libreadline6-dev libpgm-dev libnorm-dev``
+
+``cd ~``
+``git clone --recursive https://github.com/swap-dev/swap``
+``cd swap``
+``USE_SINGLE_BUILDDIR=1 make -j<number of threads>``
 
 the binaries compiled at ~/swap/build/release/bin/
 
