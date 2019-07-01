@@ -12,7 +12,7 @@ sudo apt-get install build-essential cmake pkg-config libboost-all-dev libssl-de
 cd ~
 git clone --recursive https://github.com/swap-dev/swap
 cd swap
->USE_SINGLE_BUILDDIR=1 make -j
+USE_SINGLE_BUILDDIR=1 make -j
 
 the binaries compiled at ~/swap/build/release/bin/
 
