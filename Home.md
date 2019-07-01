@@ -38,6 +38,6 @@ The binaries compiled at ``~/swap/build/release/bin/``
 
 ``cd ~/swapblock``
 
-run the explorer:
-``swap_explorer.sh``
+run the explorer:> 
+``./swap_explorer.sh``
 
