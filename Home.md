@@ -6,6 +6,7 @@ Welcome to the swap-blockchain-explorer wiki!
 
 ## **Compiling swap daemon**
 > sudo apt update
+
 sudo apt-get install build-essential cmake pkg-config libboost-all-dev libssl-dev libzmq3-dev libunbound-dev libsodium-dev libreadline6-dev libpgm-dev libnorm-dev
 cd ~
 git clone --recursive https://github.com/swap-dev/swap
