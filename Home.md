@@ -1,6 +1,6 @@
 Welcome to the swap-blockchain-explorer wiki!
 
-## **swap block explorers: **
+## Swap Block Explorers:
 1. https://explorer.xwp.fyi
 2. https://explorer2.xwp.fyi
 
