@@ -24,18 +24,18 @@ The binaries compiled at ``~/swap/build/release/bin/``
 
 ## Compile and run the swapblocks
 
-`cd ~`
+    `cd ~`
 
-`git clone https://github.com/swap-dev/swap-blockchain-explorer swapblock`
+    `git clone https://github.com/swap-dev/swap-blockchain-explorer swapblock`
 
-`cd swapblock`
+    `cd swapblock`
 
-`mkdir build && cd build`
+    `mkdir build && cd build`
 
-`cmake ..`
+    `cmake ..`
 
-`make -j<number of threads>`
-`cd ~/swapblock`
+    `make -j<number of threads>`
+    `cd ~/swapblock`
 
 run the explorer:
 `./swap_explorer.sh`
