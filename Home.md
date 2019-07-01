@@ -35,9 +35,7 @@ The binaries compiled at ``~/swap/build/release/bin/``
 >``cmake ..``
 
 >``make -j<number of threads>``
-
 >``cd ~/swapblock``
-
->run the explorer:> 
-``./swap_explorer.sh``
+>run the explorer:
+>``./swap_explorer.sh``
 
