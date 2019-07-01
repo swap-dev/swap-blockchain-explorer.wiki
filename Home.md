@@ -13,9 +13,7 @@ Welcome to the swap-blockchain-explorer wiki!
 ``cd ~``
 
 ``git clone --recursive https://github.com/swap-dev/swap``
-
 ``cd swap``
-
 ``USE_SINGLE_BUILDDIR=1 make -j<number of threads>``
 
 The binaries compiled at ``~/swap/build/release/bin/``
