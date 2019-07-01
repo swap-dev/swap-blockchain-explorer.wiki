@@ -6,7 +6,7 @@ Welcome to the swap-blockchain-explorer wiki!
 
 ## **Compiling swap daemon on Ubuntu 18.04**
 
-> ``sudo apt update``
+``sudo apt update``
 
 Installing dependencies
 
@@ -20,9 +20,11 @@ Installing dependencies
 
 ``USE_SINGLE_BUILDDIR=1 make -j<number of threads>``
 
-> the binaries compiled at ``~/swap/build/release/bin/``
+The binaries compiled at ``~/swap/build/release/bin/``
 
-Compile and run the swapblocks
+***
+
+## Compile and run the swapblocks
 
 ``cd ~``
 
