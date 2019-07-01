@@ -25,18 +25,13 @@ The binaries compiled at ``~/swap/build/release/bin/``
 ## Compile and run the swapblocks
 
     cd ~
-
     git clone https://github.com/swap-dev/swap-blockchain-explorer swapblock
-
     cd swapblock
-
     mkdir build && cd build
-
     cmake ..
-
     make -j<number of threads>
-    cd ~/swapblock
-
-    run the explorer:
-    ./swap_explorer.sh
+    
+    # run the explorer:
+    ./swapblocks -x 127.0.0.1 --testnet-url https://swaptest.coinscope.cc --enable-emission-monitor --enable-autorefresh- 
+    option --enable-block-cache --enable-tx-cache --enable-json-api --enable-pusher
 
