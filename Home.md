@@ -20,9 +20,16 @@ Installing dependencies
 
 ``USE_SINGLE_BUILDDIR=1 make -j<number of threads>``
 
-the binaries compiled at ~/swap/build/release/bin/
+the binaries compiled at ``~/swap/build/release/bin/``
 
-git clone https://github.com/swap-dev/swap-blockchain-explorer swapblock
-cd swapblock
-mkdir build && cd build
-cmake ..
+Compile and run the swapblocks
+
+``cd ~``
+
+``git clone https://github.com/swap-dev/swap-blockchain-explorer swapblock``
+
+``cd swapblock``
+
+``mkdir build && cd build``
+
+``cmake ..``
