@@ -1,11 +1,11 @@
 Welcome to the swap-blockchain-explorer wiki!
 
-## Swap Block Explorers:
+## Swap Block Explorers (version 3):
 1. https://explorer.xwp.fyi
 2. https://explorer2.xwp.fyi
 
 ## **Compiling swap daemon**
-sudo apt update
+> sudo apt update
 sudo apt-get install build-essential cmake pkg-config libboost-all-dev libssl-dev libzmq3-dev libunbound-dev libsodium-dev libreadline6-dev libpgm-dev libnorm-dev
 cd ~
 git clone --recursive https://github.com/swap-dev/swap
